@@ -19,9 +19,11 @@ Marketing Department: The marketing department can utilize this SRS to get a sen
  Home delivery of fast via phone call is popular. The process seems easy to use but at times there is miscommunication sometimes. The main drawback of placing order via phone call is that there is no visual menu shown, the employees have to repeat a lot of things again and again to the customers. It’s a time consuming process which at times irritates customers. It would be much more comfortable for the customers to have an online ordering system. It would be hassle free for users as they can select the food item they want and make payment for it. Also it will reduce the purchasing time for customers. Let us look at another benefit of using this system. Suppose I go to a fast food point and make order. Even after ordering fast food from their outlet, I have to wait at least 15 minutes for my order to be ready. Wouldn’t it be much more convenient if I ordered my fast food before using an online system and then it will tell me the time by which I have to pick my order from their counter!! It would be great for me as I don’t need to wait for my order. I need to reach there only when my order is ready. In a nutshell, we can say that improved and efficient services are provided to the customers by the inclusion of internet in your business. As a business point of view it gives you an edge over your competitors.
 
 1.5	 Risk Definition 
-1.	If location doesn’t work properly, rider may go to a different location.
-2.	If server got down for any reason it will show error request try again! 
-3.	Too much request at a same time can cause server traffic. 
+              1.If location doesn’t work properly, rider may go to a different location.
+              2.If server got down for any reason it will show error request try again! 
+              3.Too much request at a same time can cause server traffic. 
+
+
 
 
 2. Overall Description
