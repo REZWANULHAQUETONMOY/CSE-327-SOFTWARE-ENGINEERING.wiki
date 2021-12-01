@@ -33,6 +33,11 @@ The food menus and search for cuisine and food is hassle-free and it goes withou
 · The website allows the customer to keep a check on the time it will take for the restaurant to deliver their food. From taking and order to preparing it in their kitchen, to the delivery boy collecting the item and leaving for the customer’s delivery address, the website aims at giving out every piece of information. These delivery website purposes to show the estimated time of arrival of the dispatched item from the restaurant to the customer’s address.
 Another major objective of the website is to ensure that the customer can make stress free payment. They follow a procedure and redirect the customer from the food ordering app to the bank’s page where they can directly make the payment. However, most website give an option of cash on delivery, wherein the customer can directly pay the delivery boy when he reaches home with the food item.
 This delivery website are helpful to the restaurants as they get direct ratings and review from their clients. The website developers make sure to include a section of review and ratings where the customer can rate their level of satisfaction with the food and the delivery time. In most cases nowadays, the restaurants also ask for feedback on the behavior of the delivery boy.
+
+
+
+
+
 2.1 User Classes and Characteristics 
 All kind of users: The Easy Food is a powerful, yet easy web app to use so, all computer and mobile phone users are able to use it efficiently. 
 Open source software developers and contributors: 
