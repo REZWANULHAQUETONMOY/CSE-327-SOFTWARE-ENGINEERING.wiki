@@ -16,7 +16,7 @@ Actions
 •	Came up with at least one Documentation Tool (two if possible).
 
 
-Action	                     Allocated team member(s)	             Deadline
+Action	                    Allocated team member(s)	             Deadline
 Research Coding Standards	  JD,SA,AO	                     28-11-2021
 Documentation tool	            RT,SM	                     28-11-2021
 
